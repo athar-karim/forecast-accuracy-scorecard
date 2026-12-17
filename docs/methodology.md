@@ -1,6 +1,6 @@
 # Methodology and Validation
 
-## Decision this demo supports
+## Decision This Demo Supports
 
 Separate absolute forecast error from directional over- and underestimation.
 
@@ -10,10 +10,10 @@ Compare an account owner's aggregate accuracy and directional miss with the unde
 
 Check the summary against an underlying row or detailed panel before interpreting it. For a scenario control, change one assumption at a time so the effect is traceable.
 
-## Data and limits
+## Data and Limits
 
 The website describes this as an illustrative demo. This release packages the already served browser implementation and its sample fixtures, not an internal workbook, native build, or production dataset. A low net error can hide large offsetting misses; compare both measures.
 
-## Technical notes
+## Technical Notes
 
 Start a local static server as shown in the README. The entry point is index.html, with no back-end service in this release. The site may request Google Fonts; it does not include the portfolio analytics script or collect portfolio GA events. Browser storage, where used by the demo, is local to the browser.
