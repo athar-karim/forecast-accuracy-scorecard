@@ -35,7 +35,7 @@ Net forecast error flatters: an owner who over-forecasts one account and under-f
 | **Month and Week Reviews** | Month in review, plus a weekly review of submissions, replies and open questions. |
 | **Exclusions and Checks** | One-offs removed from actuals, a judgement log and launch corrections, and checks that tie back to the scorecard. |
 
-**Screens in the demo:** Scorecard · Month Blocks · Owner View · Trend · Finance vs Owners · Instances · Month in Review · Weekly Review · Exclusions and Checks · Definitions
+**Screens in the Demo:** Scorecard · Month Blocks · Owner View · Trend · Finance vs Owners · Instances · Month in Review · Weekly Review · Exclusions and Checks · Definitions
 
 ## How It Works
 
@@ -96,4 +96,4 @@ There is no install or build step. All data is embedded in `index.html`, so open
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
