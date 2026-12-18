@@ -37,6 +37,16 @@ Net forecast error flatters: an owner who over-forecasts one account and under-f
 
 **Screens in the Demo:** Scorecard · Month Blocks · Owner View · Trend · Finance vs Owners · Instances · Month in Review · Weekly Review · Exclusions and Checks · Definitions
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Absolute Variance** | The absolute difference between forecast and actual, used to rank owners. |
+| **Net, Under- and Over-Estimation** | The net miss and how much of it comes from under- and over-estimation. |
+| **Forecast Accuracy** | Accuracy by owner and by month, with a prior-month trend and target flags. |
+| **Directional Miss** | Whether an owner's forecasts tend to miss above or below actual, by month. |
+| **Finance vs Owners Accuracy** | The finance team's forecast against the owners' forecasts, by month, revenue stream and instance. |
+
 ## How It Works
 
 ```text

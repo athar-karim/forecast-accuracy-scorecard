@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this system or method, please cite it as below."
+type: software
+title: "Forecast Accuracy Scorecard"
+authors:
+  - family-names: "Karim"
+    given-names: "Athar"
+repository-code: "https://github.com/athar-karim/forecast-accuracy-scorecard"
+url: "https://athar-karim.github.io/forecast-accuracy-scorecard/"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-18"
